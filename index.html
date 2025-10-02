@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio personal</title>
+    <!-- CSS tailwind -->
+     <link rel="stylesheet" href="./src/tailwind.css">
+</head>
+<body>
+    <!--hero-->
+    <section class="h-screen bg-linear-to-bl from-black to-cyan-950 text-white p-8 flex justify-center items-center
+    ">
+        <div class="text-center">
+            <h1 class="text-3xl mb-4 font-bold"
+            >¡Hola! Soy <span class="bg-linear-to-r from-indigo-500 to-red-500
+            text-transparent bg-clip-text">Cristian</span> Camilo García Zarta</h1>
+            <p class="mt-4 text-slate-400">Ingeniero de Sistemas | Desarrollador FullStack</p>
+            <figure class="flex justify-center mt-12">
+                <img src="./img/fotoPerfil.jpg" alt="me" class="h-64 w-64 object-cover rounded-full sm:h-96 sm:w-96">
+            </figure>
+            
+            <div class="mt-12 flex justify-center">
+                <a href="#proyectos" class="px-7 py-3 bg-indigo-500 rounded-full
+                font-medium text-sm"
+                >Ver proyectos</a>
+                
+                <a href="#contacto" class="px-7 py-3 text-sm rounded-full bg-gray-700 text-white font-medium ml-3
+                border border-gray-600">Contactame</a>
+            </div>
+        </div>
+    </section>
+    <!--Sobre mi-->
+    <section class="h-screen flex p-8 justify-center items-center">
+        <div>
+            <div class="">
+                <h2 class="text-3xl font-bold mb-4 bg-linear-to-r from-indigo-500 to-red-500
+            text-transparent bg-clip-text"
+                >Sobre mí</h2>
+                <p>Soy estudiante de Ingeniería de Sistemas de ultimo semestre, apasionado por el desarrollo web y el diseño de interfaces. Me gusta aprender, crear y aportar valor en cada proyecto.</p>
+            </div>
+            <!--tecnologias con grid-->
+            <p class="text-3xl font-bold mb-4 mt-6 bg-linear-to-r from-indigo-500 to-red-500
+            text-transparent bg-clip-text">Habilidades Técnicas</p>
+            <div class="grid grid-cols-3 gap-2">
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/figma.png" alt="figma-log" class="size-10 object-contain">
+                    <p>Figma</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/html-5.png" alt="html-logo" class="size-10 object-contain">
+                    <p>HTML</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/css-icon.svg" alt="logo-css" class="size-10 object-contain">
+                    <p>CSS</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/js.png" alt="js-logo" class="size-10 object-contain">
+                    <p>Javascript</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/bootstrap5.png" alt="bootstrap-logo" class="size-10 object-contain">
+                    <p>Bootstrap</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/php.png" alt="php-icon" class="size-10 object-contain">
+                    <p>Php</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/base-de-datos.png" alt="sql-icon" class="size-10 object-contain">
+                    <p>SQL</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/tailwind-icon.png" alt="tailwind-icon" class="size-10 object-contain">
+                    <p>Tailwind</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 border border-gray-700
+                p-2 text-white text-sm rounded-md gap-2">
+                    <img src="./img/icons/python.png" alt="python-icon" class="size-10 object-contain">
+                    <p>Python</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Servicios (lo que hago)-->
+    <section class="h-screen bg-neutral-900 p-8 text-white flex items-center justify-center">
+        <div>
+            <h3 class="text-3xl font-bold bg-linear-to-r from-indigo-500 to-red-500 text-transparent
+            bg-clip-text mb-8">Servicios</h3>
+            
+            <!--card-->
+            <div class="flex p-4 items-center justify-center gap-4 mt-4 bg-gray-900 border border-indigo-500 rounded-xl h-36">
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-14 text-indigo-500">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+                    </svg>
+                </div>
+
+                <div>
+                    <h4 class="mb-2 font-bold">Creación de paginas Web</h4>
+                    <p class="text-sm text-gray-300">Desarrollo interfaces limpias y adaptadas a diferentes dispositivos, priorizando la experiencia del usuario.</p>
+                </div>
+            </div>
+            <!--card 2-->
+            <div class="flex p-4 items-center justify-center gap-4 mt-4 bg-gray-900 border border-indigo-500 rounded-xl h-36">
+                <div>
+                    <h4 class="mb-2 font-bold">Bases de Datos</h4>
+                    <p class="text-sm text-gray-300">Diseño y gestiono bases de datos relacionales con SQL.</p>
+                </div>
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-14 text-indigo-500">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+                    </svg>
+                </div>
+            </div>
+            <!--card 3-->
+            <div class="flex p-4 items-center justify-center gap-4 mt-4 bg-gray-900 border border-indigo-500 rounded-xl h-36">
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-14 text-indigo-500">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42" />
+                    </svg>
+
+                </div>
+
+                <div>
+                    <h4 class="mb-2 font-bold">Diseños en Figma</h4>
+                    <p class="text-sm text-gray-300">Diseño prototipos y maquetas de interfaces atractivas y funcionales para páginas web.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    <!--proyectos--> 
+    <section class="p-8" id="proyectos">
+        <h4 class="text-3xl font-bold bg-gradient-to-r from-indigo-500 to-red-500 bg-clip-text text-transparent pb-4">Proyectos</h4>
+        <!-- container cards proyectos-->
+        <div class="grid grid-cols-1">
+            <!--card-->
+            <div class="shadow-lg rounded-md mb-4">
+                <img src="./img/cafeteria.png" alt="mockup-cafeteria" class="rounded-t-md">
+                <div class="p-4">
+                    <!--tecnologias-->
+                    <div class="flex mb-2">
+                        <div class="bg-orange-500 text-white rounded-full px-2 py-1 mr-2">
+                            <p class="text-xs">HTML</p>
+                        </div>
+                        <div class="bg-blue-500 text-white rounded-full px-2 py-1 mr-2">
+                            <p class="text-xs">CSS</p>
+                        </div>
+                        <div class="bg-yellow-400 text-black rounded-full px-2 py-1 mr-2">
+                            <p class="text-xs">JS</p>
+                        </div>
+                    </div>
+                    <p class="font-medium text-lg mb-2">Página web para una cafetería</p>
+                    <p class="text-sm">Creación de una página estática para una cafetería en proceso de emprendimiento, diseñada para fortalecer su presencia en línea y dar a conocer su negocio.</p>
+                </div>
+            </div>
+            <!--card-->
+            <div class="shadow-lg rounded-md">
+                <img src="./img/inmoweb.png" alt="" class="rounded-t-md">
+                <div class="p-4">
+                    <!--tecnologias-->
+                    <div class="mb-2 grid grid-cols-5 gap-1">
+                        <div class="bg-orange-500 text-white rounded-full px-2 py-1 text-center">
+                            <p class="text-xs">HTML</p>
+                        </div>
+                        <div class="bg-blue-500 text-white rounded-full px-2 py-1 text-center">
+                            <p class="text-xs">CSS</p>
+                        </div>
+                        <div class="bg-yellow-400 text-black rounded-full px-2 py-1 text-center">
+                            <p class="text-xs">JS</p>
+                        </div>
+                        <div class="bg-indigo-500 text-white rounded-full px-2 py-1 text-center">
+                            <p class="text-xs">PHP</p>
+                        </div>
+                        <div class="bg-slate-600 text-white rounded-full px-2 py-1 text-center">
+                            <p class="text-xs">SQL</p>
+                        </div>
+                        <div class="bg-purple-600 text-white rounded-full px-2 py-1 col-span-2 text-center">
+                            <p class="text-xs">Bootstrap</p>
+                        </div>
+                        
+                    </div>
+                    <p class="font-medium text-lg mb-2">Página web para una inmobiliaria</p>
+                    <p class="text-sm">Desarrollo de una página web dinámica para una inmobiliaria, con gestión de propiedades en venta y panel de administración. Implementada con CRUD bajo arquitectura MVC.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Contacto-->
+    <section class="p-8" id="contacto">
+        <div>
+            <div>
+                <p class="text-3xl bg-linear-to-r from-indigo-500 to-red-500 text-transparent bg-clip-text font-bold mb-4">Contacto</p>
+                <p class="mb-4">¿Tienes un proyecto en mente? Escríbeme y lo hacemos realidad</p>
+            </div>
+            <!--redes sociales-->
+            <div class="grid grid-cols-3 gap-2 place-items-center justify-center">
+                <a href="https://www.facebook.com/cristian.garciazarta/?locale=es_LA" class="flex flex-col items-center justify-center">
+                    <img src="./img/facebook.png" alt="facebook-icon" class="size-12">
+                </a>
+                
+                <a href="https://www.linkedin.com/in/cristian-garcia1904/" class="flex flex-col items-center justify-center">
+                    <img src="./img/LinkedIn_icon.svg.webp" alt="linkedin-icon" class="size-12">
+                </a>
+                <a href="https://www.instagram.com/cris.cagz/" class="flex flex-col items-center justify-center">
+                    <img src="./img/Instagram_icon.png.webp" alt="ig-icon" class="size-12">
+                </a>
+            </div>
+
+            <p class="mt-4">Contactame directamente</p>
+            <div class="flex flex-col items-center mt-6">
+                
+                <a href="mailto:cristiangarciazarta5@gmail.com" class="rounded-full
+                font-medium text-sm px-7 py-2 flex items-center gap-3 mb-2 bg-orange-500 text-white shadow-md">
+                    Enviar correo electronico <img src="./img/email.png" alt="gmail-icon" class="size-8">
+                </a>
+                <a href="https://w.app/dykvkb" class="bg-green-500 text-white rounded-full
+                font-medium text-sm px-7 py-2 flex items-center gap-3 shadow-md">
+                WhatsApp <img src="./img/WhatsApp.png" alt="ws-icon" class="size-8"></a>
+            </div>
+            
+        </div>
+    </section>
+    <!--footer-->
+    <footer class="h-32 bg-gradient-to-t from-black via-slate-900 to-gray-950 text-gray-300 flex justify-center items-center mt-12">
+        <p class="text-sm">&copy 2025 Cristian - Todos los derechos reservados</p>
+    </footer>
+    
+</body>
+</html>
